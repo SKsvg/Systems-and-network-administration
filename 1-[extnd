@@ -1,0 +1,135 @@
+Practice questions (based on the previous tasks)
+Basic Commands
+1. Display the current date and time.
+date
+2. Display the logged-in username.
+whoami
+3. Display the computer hostname.
+hostname
+4. Display the Linux kernel name.
+uname
+5. Display the system uptime.
+uptime
+6. List all files and directories in your current location.
+      ls
+7. Display your current working directory.
+      pwd
+
+File Creation and Display
+1. Create a file called student.txt.
+      cat > student.txt
+2. Enter your name, registration number and course name.
+3. Display the contents of student.txt.
+      cat student.txt
+4. Create another file called information.txt.
+      cat > information.txt
+5. Enter five lines of information.
+6. Display the contents of information.txt.
+      cat information.txt
+
+File Copying
+1. Create a file called first.txt.
+      cat > first.txt
+2. Enter some text into the file.
+3. Copy the contents of first.txt into second.txt using cat.
+      cat first.txt > second.txt
+4. Display both files.
+      cat first.txt 
+      cat second.txt
+5. Copy first.txt into third.txt using the cp command.
+      cp first.txt third.txt
+6. Display the contents of third.txt.
+      cat third.txt
+
+File Renaming and Deletion
+1. Rename third.txt to final.txt.
+      mv third.txt final.txt
+2. Display the contents of final.txt.
+      cat final.txt
+3. Delete second.txt.
+      rm second.txt
+4. Verify that second.txt has been deleted.
+      ls
+      
+Directory Management
+1. Create a directory called Linux_Practical.
+      mkdir Linux_Practical
+2. Create a file called notes.txt in your home directory.
+      cat > notes.txt 
+3. Move notes.txt into Linux_Practical.
+      mv notes.txt Linux_Practical/
+4. List the contents of Linux_Practical.
+      cd Linux_Practical
+      ls
+      or 
+      ls Linux_Practical
+5. Rename notes.txt to linux_notes.txt.
+      mv notes.txt linux_notes.txt
+6. Display the contents of linux_notes.txt.
+      cat linux_notes.txt
+      
+Directory Navigation
+1. Navigate to the root directory.
+      cd /
+2. List all files and directories inside /.
+      ls
+3. Navigate to /home.
+      cd home
+4. List the available user directories.
+      ls
+5. Navigate to your home directory.
+      whoami
+      cd dcs-user
+6. Display your current working directory.
+      pwd
+7. Navigate to /usr/share.
+      cd /usr/share
+8. List the contents of /usr/share.
+      ls
+9. List the contents of its parent directory.
+      cd ..
+      ls
+10. Return to your home directory.
+      cd /home
+      
+Home Directory and Absolute Paths
+1. Display your home directory using echo.
+      echo ~
+2. Navigate to /usr/share.
+      cd /usr/share
+3. Display the poem file stored in your home directory using the ~ symbol.
+      cat ~/poetry/sonnet-18.txt
+4. Display your current working directory.
+      pwd
+5. Return to your home directory.
+      cd ~/home/dcs-user
+      
+File and Directory Operations
+1. Create a directory called MyStudies in your home directory.
+      mkdir MyStudies
+2. Create a subdirectory called Linux inside MyStudies.
+      cd MyStudies
+      mkdir Linux
+3. Create a file called commands.txt inside Linux.
+      cd Linux
+      cat > commands.txt
+4. Enter five Linux commands and their purposes.
+5. Create a file called practice.txt inside MyStudies.
+      cd ..
+      cat > practice.txt 
+6. Copy commands.txt into practice.txt.
+      cp commands.txt practice.txt
+      cat commands.txt practice.txt
+7. Rename practice.txt to linux_practice.txt.
+      mv practice.txt linux_practice.txt
+8. Move linux_practice.txt into the Linux directory.
+      mv linux_practice.txt Linux/
+9. Display all files inside the Linux directory.
+      cd Linux
+      ls
+10. Display the contents of both files.
+      cat commands.txt 
+      cat practice.txt
+11. Delete commands.txt.
+      rm commands.txt
+12. Verify the remaining files
