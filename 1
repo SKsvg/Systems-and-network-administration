@@ -1,0 +1,169 @@
+dcs-user@dcs-user-HP-Pro:~$ ls
+ command.txt			 encrypted.enc	   public_key.pem
+'dcs user dcs user HP Pro.md'	 message.txt	   server.crt
+'dcs user dcs user HP Pro.txt'	 Music		   server.key
+ decrypted.txt			 part5.txt	   signature.bin
+ Desktop			 Pictures	   snap
+ Documents			 private_key.pem   Templates
+ Downloads			 Public		   Videos
+dcs-user@dcs-user-HP-Pro:~$ date
+Thu Dec  3 02:39:27 PM GMT 2026
+dcs-user@dcs-user-HP-Pro:~$ whoami
+dcs-user
+dcs-user@dcs-user-HP-Pro:~$ hostname
+dcs-user-HP-Pro
+dcs-user@dcs-user-HP-Pro:~$ uname
+Linux
+dcs-user@dcs-user-HP-Pro:~$ uptime
+ 14:39:55 up 13 min,  1 user,  load average: 0.57, 0.57, 0.45
+dcs-user@dcs-user-HP-Pro:~$ cat > hello.txt
+Hello world!
+This is a text file.
+dcs-user@dcs-user-HP-Pro:~$ ls
+ command.txt			 hello.txt	   server.crt
+'dcs user dcs user HP Pro.md'	 message.txt	   server.key
+'dcs user dcs user HP Pro.txt'	 Music		   signature.bin
+ decrypted.txt			 part5.txt	   snap
+ Desktop			 Pictures	   Templates
+ Documents			 private_key.pem   Videos
+ Downloads			 Public
+ encrypted.enc			 public_key.pem
+dcs-user@dcs-user-HP-Pro:~$ ^C
+dcs-user@dcs-user-HP-Pro:~$ disp hello.txt
+Command 'disp' not found, did you mean:
+  command 'uisp' from deb uisp (20050207-4.5)
+  command 'dish' from deb dish (1.19.1-1.1)
+  command 'dicp' from deb dish (1.19.1-1.1)
+  command 'dist' from deb mmh (0.4-6)
+  command 'dist' from deb nmh (1.8-1)
+  command 'dssp' from deb dssp (4.2.2-2)
+Try: sudo apt install <deb name>
+dcs-user@dcs-user-HP-Pro:~$ man ls
+dcs-user@dcs-user-HP-Pro:~$ cat hello.txt
+Hello world!
+This is a text file.
+dcs-user@dcs-user-HP-Pro:~$ cat hello.txt
+Hello world!
+This is a text file.
+dcs-user@dcs-user-HP-Pro:~$ cat > secret-of-the-universe.txt
+Hello Universe!
+8 Planet     
+dcs-user@dcs-user-HP-Pro:~$ ls
+ command.txt			 Pictures
+'dcs user dcs user HP Pro.md'	 private_key.pem
+'dcs user dcs user HP Pro.txt'	 Public
+ decrypted.txt			 public_key.pem
+ Desktop			 secret-of-the-universe.txt
+ Documents			 server.crt
+ Downloads			 server.key
+ encrypted.enc			 signature.bin
+ hello.txt			 snap
+ message.txt			 Templates
+ Music				 Videos
+ part5.txt
+dcs-user@dcs-user-HP-Pro:~$ cat secret-of-the-universe.txt
+Hello Universe!
+8 Planet
+dcs-user@dcs-user-HP-Pro:~$ cat secret-of-the-universe.txt > answer.txt
+dcs-user@dcs-user-HP-Pro:~$ ls
+ answer.txt			 part5.txt
+ command.txt			 Pictures
+'dcs user dcs user HP Pro.md'	 private_key.pem
+'dcs user dcs user HP Pro.txt'	 Public
+ decrypted.txt			 public_key.pem
+ Desktop			 secret-of-the-universe.txt
+ Documents			 server.crt
+ Downloads			 server.key
+ encrypted.enc			 signature.bin
+ hello.txt			 snap
+ message.txt			 Templates
+ Music				 Videos
+dcs-user@dcs-user-HP-Pro:~$ cat
+dcs-user@dcs-user-HP-Pro:~$ cat hello.txt > answer.txt
+dcs-user@dcs-user-HP-Pro:~$ cat answer.txt
+Hello world!
+This is a text file.
+dcs-user@dcs-user-HP-Pro:~$ rm hello.txt
+dcs-user@dcs-user-HP-Pro:~$ ls
+ answer.txt			 Pictures
+ command.txt			 private_key.pem
+'dcs user dcs user HP Pro.md'	 Public
+'dcs user dcs user HP Pro.txt'	 public_key.pem
+ decrypted.txt			 secret-of-the-universe.txt
+ Desktop			 server.crt
+ Documents			 server.key
+ Downloads			 signature.bin
+ encrypted.enc			 snap
+ message.txt			 Templates
+ Music				 Videos
+ part5.txt
+dcs-user@dcs-user-HP-Pro:~$ mv answer.txt message.txt
+dcs-user@dcs-user-HP-Pro:~$ ls
+ command.txt			 Pictures
+'dcs user dcs user HP Pro.md'	 private_key.pem
+'dcs user dcs user HP Pro.txt'	 Public
+ decrypted.txt			 public_key.pem
+ Desktop			 secret-of-the-universe.txt
+ Documents			 server.crt
+ Downloads			 server.key
+ encrypted.enc			 signature.bin
+ message.txt			 snap
+ Music				 Templates
+ part5.txt			 Videos
+dcs-user@dcs-user-HP-Pro:~$ rm missing.txt
+rm: cannot remove 'missing.txt': No such file or directory
+dcs-user@dcs-user-HP-Pro:~$ cat secret-of-the-universe.txt >
+bash: syntax error near unexpected token `newline'
+cs-user@dcs-user-HP-Pro:~$ pwd
+/home/dcs-user
+dcs-user@dcs-user-HP-Pro:~$ cd home
+bash: cd: home: No such file or directory
+dcs-user@dcs-user-HP-Pro:~$ cd
+dcs-user@dcs-user-HP-Pro:~$ cd /
+dcs-user@dcs-user-HP-Pro:/$ pwd
+/
+dcs-user@dcs-user-HP-Pro:/$ ls
+backup.sh	   etc		      lost+found  run		      tmp
+bin		   finance_shared     media	  sbin		      usr
+bin.usr-is-merged  home		      mnt	  sbin.usr-is-merged  var
+boot		   lib		      opt	  snap
+cdrom		   lib64	      proc	  srv
+dev		   lib.usr-is-merged  root	  sys
+dcs-user@dcs-user-HP-Pro:/$ cd home
+dcs-user@dcs-user-HP-Pro:/home$ pwd
+/home
+dcs-user@dcs-user-HP-Pro:/home$ ls
+alice  bob  dcs  dcs-user  devadmin  saravanan	testuser
+dcs-user@dcs-user-HP-Pro:/home$ whoami
+dcs-user
+dcs-user@dcs-user-HP-Pro:/home$ cd dcs-user
+dcs-user@dcs-user-HP-Pro:~$ pwd
+/home/dcs-user
+
+
+
+
+dcs-user@dcs-user-HP-Pro:/usr/share$ cd ..
+dcs-user@dcs-user-HP-Pro:/usr$ pwd
+/usr
+dcs-user@dcs-user-HP-Pro:/usr$ ls
+bin  games  include  lib  lib64  libexec  local  sbin  share  src
+dcs-user@dcs-user-HP-Pro:/usr$ cd ..
+dcs-user@dcs-user-HP-Pro:/$ ls
+backup.sh	   etc		      lost+found  run		      tmp
+bin		   finance_shared     media	  sbin		      usr
+bin.usr-is-merged  home		      mnt	  sbin.usr-is-merged  var
+boot		   lib		      opt	  snap
+cdrom		   lib64	      proc	  srv
+dev		   lib.usr-is-merged  root	  sys
+dcs-user@dcs-user-HP-Pro:/$ pwd
+/
+dcs-user@dcs-user-HP-Pro:/$ echo ~
+/home/dcs-user
+dcs-user@dcs-user-HP-Pro:/$ cat ~/poem
+cat: /home/dcs-user/poem: No such file or directory
+dcs-user@dcs-user-HP-Pro:/$ cat ~/sonnet-18.txt
+cat: /home/dcs-user/sonnet-18.txt: No such file or directory
+dcs-user@dcs-user-HP-Pro:/$ cat ~/poetry/sonnet-18.txt
+Shall I compare thee to a summer's day?
+Thou art more lovely and more temperate.
